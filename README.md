@@ -12,9 +12,9 @@ PagoPA payments.
 
 ## My own projects
 
-- **[swu-metanalysis](https://github.com/vincenzodisieno/swu-metanalysis)**: competitive
-  meta analysis for Star Wars: Unlimited, live at
-  [metanalysis.vincenzodisieno.org](https://metanalysis.vincenzodisieno.org). It scrapes
+- **[swu-metanalysis](https://github.com/vincenzodisieno/swu-metanalysis)**: I play
+  Star Wars: Unlimited competitively, and this is the meta analysis tool I wanted
+  for it, live at [metanalysis.vincenzodisieno.org](https://metanalysis.vincenzodisieno.org). It scrapes
   tournament results every week, resolves every deck against the card catalog and
   ranks archetypes by meta share and smoothed win rate.
   AdonisJS, SvelteKit, PostgreSQL, Playwright.
